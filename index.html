@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://alcherman.github.io/">
     <title>Aleksey Cherman | Theoretical Physics</title>
-    <meta name="description" content="Aleksey Cherman - Assistant Professor of Physics at the University of Minnesota. Research in quantum field theory, QCD, and nuclear theory.">
+    <meta name="description" content="Aleksey Cherman - Associate Professor of Physics at the University of Minnesota. Research in quantum field theory, QCD, and nuclear theory.">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="hero">
         <div class="container">
             <h1>Aleksey Cherman</h1>
-            <p class="subtitle">Assistant Professor of Physics</p>
+            <p class="subtitle">Associate Professor of Physics</p>
             <p class="affiliation">University of Minnesota</p>
         </div>
     </header>
@@ -94,10 +95,11 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Aleksey Cherman</p>
+            <p>&copy; <span id="copyright-year">2026</span> Aleksey Cherman</p>
         </div>
     </footer>
 
+    <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
     <script src="js/tabs.js"></script>
     <script src="js/papers.js"></script>
 </body>
